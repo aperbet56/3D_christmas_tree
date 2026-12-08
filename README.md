@@ -1,5 +1,7 @@
 ## 🎄 SAPIN DE NOEL 3D
 
+## 🚀 Le challenge
+
 Une expérience web festive, interactive et responsive réalisée en **HTML5 Canvas**, **CSS3** et **JavaScript (Vanilla)**, sans aucune dépendance externe lourde.
 
 ## ✨ Fonctionnalités
@@ -13,3 +15,23 @@ Une expérience web festive, interactive et responsive réalisée en **HTML5 Can
   - 💡 **Fixe** : Éclairage continu et chaleureux.
   - 🌑 **Éteint** : Mode veille mettant en valeur la silhouette et la neige.
 - **Design 100 % Responsive** : Adaptation automatique aux écrans d'ordinateurs, tablettes et smartphones.
+
+## 📸 Démonstration
+
+Lien vers le projet :
+
+## 🛠️ Projet développé avec
+
+- Utilisation des balises sémantiques HTML5
+- CSS3
+- Flexbox
+- Utilisation d'un normaliseur : le fichier normalize.css
+- Page web responsive
+- Position absolute et relative
+- Commentaires HTML
+- Commentaires CSS
+- Inmportation de la police "Montserrat"
+- JavaScript (ES6)
+- Code JavaScript commenté
+- addeventListener
+- canvas
