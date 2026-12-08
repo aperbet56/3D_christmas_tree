@@ -1,3 +1,15 @@
 ## 🎄 SAPIN DE NOEL 3D
 
 Une expérience web festive, interactive et responsive réalisée en **HTML5 Canvas**, **CSS3** et **JavaScript (Vanilla)**, sans aucune dépendance externe lourde.
+
+## ✨ Fonctionnalités
+
+- **Sapin 3D en rotation continue** : guirlandes lumineuses et boules de Noël avec reflets.
+- **Étoile dorée pulsante** : Surmonte le sapin avec un effet de halo lumineux (`glow`) animé.
+- **Ambiance hivernale** : Chute de flocons de neige avec effet de parallaxe (profondeur, tailles et vitesses variées) sur un ciel nocturne dégradé.
+- **4 modes d'éclairage interactifs** :
+  - ✨ **Doux** : Scintillement lent et asynchrone.
+  - 🎉 **Festif** : Clignotement rapide et dynamique.
+  - 💡 **Fixe** : Éclairage continu et chaleureux.
+  - 🌑 **Éteint** : Mode veille mettant en valeur la silhouette et la neige.
+- **Design 100 % Responsive** : Adaptation automatique aux écrans d'ordinateurs, tablettes et smartphones.
