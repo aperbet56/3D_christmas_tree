@@ -50,3 +50,7 @@ reserve_ton_coaching/
 │
 └── README.md           # Fichier de documentation du projet
 ```
+
+## 📝 Licence
+
+Projet libre d'utilisation et de modification pour vos créations personnelles ou vos vœux de fin d'année. 🎅✨
