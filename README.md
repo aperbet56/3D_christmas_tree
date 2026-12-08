@@ -35,3 +35,18 @@ Lien vers le projet :
 - Code JavaScript commenté
 - addeventListener
 - canvas
+
+## 📂 Structure du projet
+
+```text
+reserve_ton_coaching/
+│
+├── index.html          # Page principale du site
+├── normalize.css       # Fichier normalize.css
+├── style.css           # Règles de design
+├── script.js           # Logique globale Moteur de rendu 3D sur Canvas, animations et interactions
+│
+├── img/                # favicon et prewiews
+│
+└── README.md           # Fichier de documentation du projet
+```
