@@ -23,7 +23,7 @@ body {
     align-items: center;
     /* Dégradé ciel nocturne hivernal */
     background: radial-gradient(circle at 50% 35%, #16284c 0%, #091124 60%, #03060e 100%);
-    font-family: 'Montserrat', sans-serif;
+    font-family: "Montserrat", sans-serif;
     user-select: none;
 }
 
@@ -72,7 +72,7 @@ canvas {
     color: #f8fafc;
     padding: 10px 20px;
     border-radius: 30px;
-    font-family: 'Montserrat', sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-size: 0.9rem;
     font-weight: 500;
     cursor: pointer;
